@@ -1,0 +1,11 @@
+[package]
+name = "rcore"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev]
+debug = true
+opt-level = 0
+
+[dependencies]
+sbi-rt = {version = "0.0.2", features = ["legacy"] }
